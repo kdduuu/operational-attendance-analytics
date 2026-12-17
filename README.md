@@ -41,7 +41,7 @@ The figures are counts, not absenteeism rates. Missing justification is not proo
 
 ## Power BI
 
-The demonstration report preserves the original four-page design, model and DAX: executive overview, company/operation/justification, drivers and duration, methodology and validation. Its seven data sources were switched to the synthetic CSVs and the visible figures were checked against the pipeline. See [report methodology and results](docs/POWER_BI_DEMO.md). The local PBIX is excluded from version control because its imported model has not been independently audited for retained confidential metadata. A reviewed demonstration PDF can be added separately.
+The demonstration report preserves the original four-page design, model and DAX: executive overview, company/operation/justification, drivers and duration, methodology and validation. Its seven data sources were switched to the synthetic CSVs and the visible figures were checked against the pipeline. See [report methodology and results](docs/POWER_BI_DEMO.md). The local PBIX is excluded from version control because its imported model has not been independently audited for retained confidential metadata. [View the four-page Power BI demonstration report (PDF)](relatorios/Gest%C3%A3o%20de%20Frequ%C3%AAncia%20Operacional%20-%20Demo.pdf).
 
 ## Publication
 
