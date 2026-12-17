@@ -3,10 +3,12 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .env
-/data/
+dados/
 *.xlsx
 *.xls
 *.csv
+*.zip
 *.pbix
 *.pbit
-*.zip
+*.pdf
+.env.*
